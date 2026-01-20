@@ -1,0 +1,33 @@
+
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #31cc67;
+    margin: 0;
+    padding: 20px;
+    }
+    
+    
+    h1 {
+    text-align: center;
+    }
+    
+    
+    .box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    }
+    
+    
+    img {
+    width: 100%;
+    max-width: 400px;
+    }
+
+    .ingredienser{
+      width: 100%;
+      width: 300px;
+    }
+
+    
+    
